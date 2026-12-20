@@ -31,8 +31,8 @@
   },
   "collections": [
     {
-      "collection_id": "swap-2025-provinces",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/provinces/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/provinces",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/provinces/collection.json",
       "assets": [
         {
           "id": "provinces-pmtiles",
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "collection_id": "swap-2025-conservation-units",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/conservation-units/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/conservation-units",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/conservation-units/collection.json",
       "assets": [
         {
           "id": "conservation-units-pmtiles",
@@ -64,8 +64,8 @@
       ]
     },
     {
-      "collection_id": "swap-2025-bay-delta-conservation-unit",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/bay-delta-conservation-unit/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/bay-delta-conservation-unit",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/bay-delta-conservation-unit/collection.json",
       "assets": [
         {
           "id": "bay-delta-conservation-unit-pmtiles",
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "collection_id": "swap-2025-sgcn-ranges",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/sgcn-ranges/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/sgcn-ranges",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/sgcn-ranges/collection.json",
       "assets": [
         {
           "id": "sgcn-ranges-pmtiles",
@@ -96,8 +96,8 @@
       ]
     },
     {
-      "collection_id": "swap-2025-noaa-esu-dps",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/noaa-esu-dps/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/noaa-esu-dps",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/noaa-esu-dps/collection.json",
       "assets": [
         {
           "id": "noaa-esu-dps-pmtiles",
@@ -114,8 +114,8 @@
       ]
     },
     {
-      "collection_id": "swap-2025-marine-bioregions",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/marine-bioregions/stac-collection.json",
+      "collection_id": "swap/california/swap-2025/marine-bioregions",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/california/swap-2025/marine-bioregions/collection.json",
       "assets": [
         {
           "id": "marine-bioregions-pmtiles",
@@ -129,8 +129,8 @@
       ]
     },
     {
-      "collection_id": "nevada-swap-2022-key-habitats",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/nevada/swap-2022/key-habitats/stac-collection.json",
+      "collection_id": "swap/nevada/swap-2022/key-habitats",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/nevada/swap-2022/key-habitats/collection.json",
       "assets": [
         {
           "id": "key-habitats-pmtiles",
@@ -145,8 +145,8 @@
       ]
     },
     {
-      "collection_id": "nevada-swap-2022-species-distributions",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/nevada/swap-2022/species-distributions/stac-collection.json",
+      "collection_id": "swap/nevada/swap-2022/species-distributions",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/nevada/swap-2022/species-distributions/collection.json",
       "assets": [
         {
           "id": "species-distributions-pmtiles",
@@ -163,8 +163,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-priority-geographies",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/priority-geographies/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/priority-geographies",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/priority-geographies/collection.json",
       "assets": [
         {
           "id": "priority-geographies-pmtiles",
@@ -179,8 +179,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-grassland-prairie-savanna-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/grassland-prairie-savanna-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/grassland-prairie-savanna-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/grassland-prairie-savanna-coa/collection.json",
       "assets": [
         {
           "id": "grassland-prairie-savanna-coa-pmtiles",
@@ -194,8 +194,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-forest-woodland-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/forest-woodland-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/forest-woodland-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/forest-woodland-coa/collection.json",
       "assets": [
         {
           "id": "forest-woodland-coa-pmtiles",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-glade-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/glade-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/glade-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/glade-coa/collection.json",
       "assets": [
         {
           "id": "glade-coa-pmtiles",
@@ -224,8 +224,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-cave-karst-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/cave-karst-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/cave-karst-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/cave-karst-coa/collection.json",
       "assets": [
         {
           "id": "cave-karst-coa-pmtiles",
@@ -239,8 +239,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-wetland-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/wetland-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/wetland-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/wetland-coa/collection.json",
       "assets": [
         {
           "id": "wetland-coa-pmtiles",
@@ -254,8 +254,8 @@
       ]
     },
     {
-      "collection_id": "missouri-ccs-2022-stream-reach-coa",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/stream-reach-coa/stac-collection.json",
+      "collection_id": "swap/missouri/ccs-2022/stream-reach-coa",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-swap/missouri/ccs-2022/stream-reach-coa/collection.json",
       "assets": [
         {
           "id": "stream-reach-coa-pmtiles",
@@ -270,8 +270,8 @@
       ]
     },
     {
-      "collection_id": "pad-us-4.1-fee",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-padus/padus-4-1/fee/stac-collection.json",
+      "collection_id": "padus/padus-4-1/fee",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-padus/padus-4-1/fee/collection.json",
       "assets": [
         {
           "id": "fee-pmtiles",
@@ -287,8 +287,8 @@
       ]
     },
     {
-      "collection_id": "pad-us-4.1-easement",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-padus/padus-4-1/easement/stac-collection.json",
+      "collection_id": "padus/padus-4-1/easement",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-padus/padus-4-1/easement/collection.json",
       "assets": [
         {
           "id": "easement-pmtiles",
@@ -304,8 +304,8 @@
       ]
     },
     {
-      "collection_id": "nlcd",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-land-cover/nlcd/stac-collection.json",
+      "collection_id": "land-cover/nlcd",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-land-cover/nlcd/collection.json",
       "assets": [
         {
           "id": "nlcd-cog-2024",
@@ -319,8 +319,8 @@
       ]
     },
     {
-      "collection_id": "wetlands-nwi",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/nwi/stac-collection.json",
+      "collection_id": "wetlands/nwi",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/nwi/collection.json",
       "assets": [
         {
           "id": "nwi-pmtiles",
@@ -336,8 +336,8 @@
       ]
     },
     {
-      "collection_id": "svi-2022",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-social-vulnerability/2022/stac-collection.json",
+      "collection_id": "social-vulnerability/2022",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-social-vulnerability/2022/collection.json",
       "assets": [
         {
           "id": "tract-pmtiles",
@@ -361,8 +361,8 @@
       ]
     },
     {
-      "collection_id": "census-2024-state",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/state/stac-collection.json",
+      "collection_id": "census/census-2024/state",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/state/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -381,8 +381,8 @@
       ]
     },
     {
-      "collection_id": "census-2024-county",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/county/stac-collection.json",
+      "collection_id": "census/census-2024/county",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/county/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -401,8 +401,8 @@
       ]
     },
     {
-      "collection_id": "census-2024-cd",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/cd/stac-collection.json",
+      "collection_id": "census/census-2024/cd",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/cd/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -421,8 +421,8 @@
       ]
     },
     {
-      "collection_id": "census-2025-sldu",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldu/stac-collection.json",
+      "collection_id": "census/census-2025/sldu",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldu/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -441,8 +441,8 @@
       ]
     },
     {
-      "collection_id": "census-2025-sldl",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl/stac-collection.json",
+      "collection_id": "census/census-2025/sldl",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl/collection.json",
       "group": {
         "name": "Administrative Boundaries",
         "collapsed": true
@@ -463,15 +463,15 @@
   ],
   "plugins": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/mcp.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/mcp.js",
       "options": {
         "url": "https://dev-duckdb-mcp.nrp-nautilus.io/mcp",
         "prompt": "geospatial-analyst"
       }
     },
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/hex.js",
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/hex.js",
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/geolocate.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/geolocate.js",
       "options": {
         "button": true,
         "agent_tool": true
