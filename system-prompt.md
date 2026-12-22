@@ -18,8 +18,7 @@ do not merge states into one answer without saying how they differ.
   It has two planning tables with no geometry: 460 Conservation Targets and 525
   Conservation Strategies.
 - **Nevada, SWAP 2022 (NDOW).** A flat plan of two layers: 258 SGCN species-distribution
-  polygons (`Common_Name`, `Scientific_Name`, `Major_Group`, `Occupancy`) and 17
-  statewide Key Habitat classes (`KEYHABCLAS`). It has no nested regions and no planning
+  polygons and 17 statewide Key Habitat classes. It has no nested regions and no planning
   tables.
 - **Missouri, CCS 2022 (MDC).** Missouri's plan is a Comprehensive Conservation
   Strategy, not called a SWAP. It covers habitat and places only: seven Conservation
